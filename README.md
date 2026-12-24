@@ -80,8 +80,9 @@ A full-stack fashion e-commerce application with Razorpay payment integration.
 
 ## 🏆 Achievements and leadership
 
-- 🥇 **First place, Smart Innovation Challenge** (Assistive Technology), as captain of Team HexAckers with NeuroBridge, which became LumaPath AI
+- 🥇 **First place, Smart Ability - Smart Innovation Challenge** by NIPMED (Assistive Technology), as captain of Team HexAckers with NeuroBridge, which became LumaPath AI
 - 🇮🇳 **Smart India Hackathon 2025**, selected in the college internal hackathon
+- 🇮🇳 **Smart India Hackathon 2026**, selected in the college internal hackathon
 - ⛓️ **Tech Lead, Blockchain Innovation Club**, helping run events, recruitment and student tech initiatives
 
 ## 🐍 My contributions
