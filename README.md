@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Arjun K, AI and ML undergraduate and full-stack developer"/>
+<img src="./assets/hero-avatar.svg" width="100%" alt="Arjun K, AI and ML undergraduate and full-stack developer"/>
 
 <br/>
 
